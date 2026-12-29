@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.90"
 description = "OpenCV-style AverageHash in Rust for 64-bit image fingerprints."
+keywords = ["average-hash", "opencv", "image-hashing", "image-similarity"]
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/3esmit/rust-cv-average"
 
